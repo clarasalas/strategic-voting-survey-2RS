@@ -1,0 +1,26 @@
+item,bundle,in_mean,direction_0,direction_10,french_waves,note
+lrgen,summary,no,extreme left,extreme right,1999-2024,Function 2 (experts' general left-right)
+lrecon,summary,no,extreme left,extreme right,1999-2024,Experts' economic summary; compared but not averaged (would double-count the items)
+galtan,summary,no,libertarian/postmaterialist,traditional/authoritarian,1999-2024,Experts' cultural summary; compared but not averaged
+spendvtax,economic,yes,improve public services,reduce taxes,2006-2024,As coded
+deregulation,economic,yes,oppose deregulation,support deregulation,2006-2024,As coded
+redistribution,economic,yes,favour redistribution,oppose redistribution,2006-2024,As coded
+econ_interven,economic,no,favour state intervention,oppose state intervention,2014 and 2019 only,Visuals only: missing in 2006/2010/2024
+civlib_laworder,cultural,yes,civil liberties,tough on crime,2006-2024,As coded
+religious_principles,cultural,yes,oppose religion in politics,support religion in politics,2006-2024,As coded
+immigrate_policy,cultural,yes,liberal immigration policy,restrictive immigration policy,2006-2024,As coded
+multiculturalism,cultural,yes,multiculturalism,assimilation,2006-2024,As coded
+ethnic_minorities,cultural,yes,more rights for minorities,oppose more rights,2006-2024,As coded
+nationalism,cultural,yes,cosmopolitan,nationalist,2006 and 2014-2024,Missing in 2010
+sociallifestyle,cultural,yes,liberal (gay rights; gender equality),oppose liberal policies,2006-2019,Missing in 2024 (replaced by womens_rights / lgbtq_rights / samesex_marriage)
+environment,environment,no,environment even at cost of growth,growth even at cost of environment,2010-2024,Shown not averaged (decided 5 Dec). 0 = pro-environment
+womens_rights,cultural,no,support,oppose,2024 only,Visuals for 2024 only
+lgbtq_rights,cultural,no,support,oppose,2024 only,Visuals for 2024 only
+samesex_marriage,cultural,no,support,oppose,2024 only,Visuals for 2024 only
+climate_change,environment,no,climate policy even at cost of growth,growth even at cost of climate policy,2024 only,Visuals for 2024 only
+eu_position,other,no,strongly opposed (1),strongly in favour (7),1999-2024,"1-7 scale. No left-right direction in France: LFI and RN both Eurosceptic. Shown, not averaged"
+protectionism,other,no,trade liberalisation,protect domestic producers,2019-2024,"Left and right protectionism (LFI, RN): no left-right direction. Codebook says 2019 only but 2024 has values"
+people_vs_elite,other,no,elected representatives decide,the people decide,2019-2024,"Populism, both ends. Codebook says 2024 only but 2019 has values"
+urban_rural,other,no,urban interests,rural interests,2006-2024,No clear left-right direction
+regions,other,no,favour decentralisation,oppose decentralisation,2006-2024,No clear left-right direction
+anti_islam_rhetoric,salience,no,not important,extremely important,2019-2024,"A salience item, not a position: excluded from positions"
