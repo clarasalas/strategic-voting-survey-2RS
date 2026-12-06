@@ -194,3 +194,19 @@ docs/            the interactive page (generated) and its preview
 Every issue's coding is in [`party_positions/item_coding.csv`](party_positions/item_coding.csv).
 
 </details>
+
+## Licence
+
+Copyright © 2026 Clara Salas.
+
+The code is free software, licensed under the [GNU General Public License v3.0 or later](LICENSE): you may use,
+modify and redistribute it, and anything you distribute that is based on it must be released under the same
+licence. The issue coding and the interactive page's text, charts and preview are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the CHES values keep the terms of their source. See
+[`LICENSE-DATA.md`](LICENSE-DATA.md).
+
+---
+
+Clara Salas (ENS-PSL). Complementary analysis to the agent-based model
+[strategic-voting-abm-2RS](https://github.com/clarasalas/strategic-voting-abm-2RS), which started as a master's
+thesis.
