@@ -1,0 +1,15 @@
+# Data are never committed: CHES has no redistribution licence; the CDSP panels are restricted access.
+data_raw/
+data_cdsp/
+**/data_raw/
+**/data_cdsp/
+*.dta
+*.sav
+*.sas7bdat
+# Tables are rebuilt by the scripts and may contain source values.
+**/tables/
+# System and Python clutter
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
