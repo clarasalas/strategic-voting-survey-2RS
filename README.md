@@ -27,7 +27,7 @@ placement compares with its issues, and what the left–right line leaves out.
 In a two-round election, only the top two candidates of the first round reach the runoff. Voters whose favourite
 looks out of reach may switch to a candidate who can make it: this is strategic voting. This project is one of four
 that study how it works, with an agent-based model,
-[strategic-voting-abm-2RS](https://github.com/clarasalas/strategic-voting-abm-2RS), a geographic study,
+[strategic-voting-thesis-model-2RS](https://github.com/clarasalas/strategic-voting-thesis-model-2RS), a geographic study,
 [strategic-voting-geo-2RS](https://github.com/clarasalas/strategic-voting-geo-2RS), and a study of the polls,
 [strategic-voting-polls-2RS](https://github.com/clarasalas/strategic-voting-polls-2RS).
 
@@ -208,5 +208,5 @@ licence. The issue coding and the interactive page's text, charts and preview ar
 ---
 
 Clara Salas (ENS-PSL). Complementary analysis to the agent-based model
-[strategic-voting-abm-2RS](https://github.com/clarasalas/strategic-voting-abm-2RS), which started as a master's
+[strategic-voting-thesis-model-2RS](https://github.com/clarasalas/strategic-voting-thesis-model-2RS), which started as a master's
 thesis.
